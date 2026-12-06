@@ -1,0 +1,1 @@
+Num_pixels,Cant_Esferas,Steps,Radio,Lado,Longitud

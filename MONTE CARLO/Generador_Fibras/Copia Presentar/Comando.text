@@ -1,0 +1,6 @@
+g++ -fopenmp Generador_Fibras.cpp -o Generador_Fibras
+
+g++ -fopenmp Verificador_Coorelacion.cpp -o Verificador
+
+g++ -fopenmp Coorelacion_S2_Variando_L.cpp -o Coorelacion
+python Graficador_S2.py

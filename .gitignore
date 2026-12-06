@@ -1,0 +1,22 @@
+cat << 'EOF' > .gitignore
+# Libros y material pesado
+MATERIAL/
+
+# Ejecutables y binarios compilados
+*.exe
+*.bin
+*.lib
+*.o
+*.out
+
+# Datasets, modelos y mallas pesadas
+*.mat
+*.pth
+*.csv
+*.msh
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+EOF
